@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="170" viewBox="0 0 700 170" role="img" aria-label="Progress: DFE modules 2 of 12, practice cases 1">
+<defs><linearGradient id="pb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4F5BFF"/><stop offset="1" stop-color="#18C5C0"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16254A"/><stop offset="1" stop-color="#0E1A36"/></linearGradient></defs>
+<rect width="700" height="170" rx="18" fill="url(#card)" stroke="#2A3B66"/>
+<text x="30" y="40" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#E8F1F8">My learning progress</text>
+<text x="670" y="40" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8CA0B8">updated 26 Dec 2026</text>
+<text x="30" y="80" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#CFE3F2">EC-Council DFE modules</text>
+<text x="670" y="80" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" fill="#18C5C0">2 / 12</text>
+<rect x="30" y="92" width="640" height="12" rx="6" fill="#0A1228"/><rect x="30" y="92" width="107" height="12" rx="6" fill="url(#pb)"/>
+<text x="30" y="138" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="600" fill="#CFE3F2">Practice cases finished</text>
+<g transform="translate(250,124)"><circle cx="8" cy="8" r="8" fill="#FFB454"/><path d="M4,8 l3,3 l6,-6" fill="none" stroke="#0B1220" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="36" cy="8" r="7" fill="none" stroke="#3A4C78" stroke-width="2" stroke-dasharray="3 3"/><circle cx="62" cy="8" r="7" fill="none" stroke="#3A4C78" stroke-width="2" stroke-dasharray="3 3"/></g>
+<text x="670" y="138" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" fill="#FFB454">1</text>
+</svg>

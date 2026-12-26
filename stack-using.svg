@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="704" height="104" viewBox="0 0 704 104" role="img" aria-label="Tools I use now: macOS, Terminal, SHA-256, Git, GitHub, Markdown">
+<defs><linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16254A"/><stop offset="1" stop-color="#0E1A36"/></linearGradient></defs>
+<g transform="translate(0,0)">
+<rect width="104" height="104" rx="20" fill="url(#tile)" stroke="#4F5BFF" stroke-opacity="0.55" stroke-width="1.5"/>
+<rect x="1" y="1" width="102" height="102" rx="19" fill="none" stroke="#FFFFFF" stroke-opacity="0.06"/>
+<circle cx="52.0" cy="40" r="25" fill="#4F5BFF" fill-opacity="0.16"/>
+<text x="52.0" y="48" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="800" fill="#4F5BFF">mac</text>
+<text x="52.0" y="90" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#DCE7F5">macOS</text></g><g transform="translate(120,0)">
+<rect width="104" height="104" rx="20" fill="url(#tile)" stroke="#18C5C0" stroke-opacity="0.55" stroke-width="1.5"/>
+<rect x="1" y="1" width="102" height="102" rx="19" fill="none" stroke="#FFFFFF" stroke-opacity="0.06"/>
+<circle cx="52.0" cy="40" r="25" fill="#18C5C0" fill-opacity="0.16"/>
+<text x="52.0" y="46" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="17" font-weight="800" fill="#18C5C0">&gt;_</text>
+<text x="52.0" y="90" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#DCE7F5">Terminal</text></g><g transform="translate(240,0)">
+<rect width="104" height="104" rx="20" fill="url(#tile)" stroke="#FFB454" stroke-opacity="0.55" stroke-width="1.5"/>
+<rect x="1" y="1" width="102" height="102" rx="19" fill="none" stroke="#FFFFFF" stroke-opacity="0.06"/>
+<circle cx="52.0" cy="40" r="25" fill="#FFB454" fill-opacity="0.16"/>
+<text x="52.0" y="48" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="800" fill="#FFB454">SHA</text>
+<text x="52.0" y="90" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#DCE7F5">SHA-256</text></g><g transform="translate(360,0)">
+<rect width="104" height="104" rx="20" fill="url(#tile)" stroke="#FF8A5B" stroke-opacity="0.55" stroke-width="1.5"/>
+<rect x="1" y="1" width="102" height="102" rx="19" fill="none" stroke="#FFFFFF" stroke-opacity="0.06"/>
+<circle cx="52.0" cy="40" r="25" fill="#FF8A5B" fill-opacity="0.16"/>
+<text x="52.0" y="48" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="800" fill="#FF8A5B">git</text>
+<text x="52.0" y="90" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#DCE7F5">Git</text></g><g transform="translate(480,0)">
+<rect width="104" height="104" rx="20" fill="url(#tile)" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1.5"/>
+<rect x="1" y="1" width="102" height="102" rx="19" fill="none" stroke="#FFFFFF" stroke-opacity="0.06"/>
+<circle cx="52.0" cy="40" r="25" fill="#8B5CF6" fill-opacity="0.16"/>
+<text x="52.0" y="48" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="800" fill="#8B5CF6">GH</text>
+<text x="52.0" y="90" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#DCE7F5">GitHub</text></g><g transform="translate(600,0)">
+<rect width="104" height="104" rx="20" fill="url(#tile)" stroke="#3FB27F" stroke-opacity="0.55" stroke-width="1.5"/>
+<rect x="1" y="1" width="102" height="102" rx="19" fill="none" stroke="#FFFFFF" stroke-opacity="0.06"/>
+<circle cx="52.0" cy="40" r="25" fill="#3FB27F" fill-opacity="0.16"/>
+<text x="52.0" y="48" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="800" fill="#3FB27F">MD</text>
+<text x="52.0" y="90" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="600" fill="#DCE7F5">Markdown</text></g></svg>

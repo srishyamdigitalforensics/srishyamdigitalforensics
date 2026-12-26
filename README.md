@@ -1,16 +1,82 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Sri Shyam 👋</h1>
 
-<!--
-**srishyamdigitalforensics/srishyamdigitalforensics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="assets/typing.svg" alt="Aspiring Digital Forensics and Incident Response Analyst. Learning evidence handling, one case at a time. Evidence first. Proof always." />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="assets/banner.svg" alt="Welcome to my DFIR Space" width="100%" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔎 About Me
+
+<table>
+<tr>
+<td valign="middle">
+<ul>
+<li>🎯 Building my path into <b>Digital Forensics &amp; Incident Response</b> (DFIR) in London, UK</li>
+<li>🎓 Studying <b>MSc Cyber Security</b> at the University of Hertfordshire</li>
+<li>📘 Working through the <b>EC-Council Digital Forensics Essentials (DFE)</b> course</li>
+<li>🧪 Practising real habits: <b>keep the original safe, work on a copy, prove it with a hash</b></li>
+<li>📝 Learning in public: every practice case gets a report and a chain-of-custody log</li>
+</ul>
+</td>
+<td align="center" width="340">
+  <img src="assets/about.svg" alt="Hard disk with a magnifier showing a fingerprint" width="320" />
+</td>
+</tr>
+</table>
+
+---
+
+## 🧰 Tools & Ecosystem
+
+**Tools I use now**
+
+<p>
+  <img src="assets/stack-using.svg" alt="Tools I use now: macOS, Terminal, SHA-256, Git, GitHub, Markdown" />
+</p>
+
+**Tools I want to learn next**
+
+<p>
+  <img src="assets/stack-learning.svg" alt="Tools I am learning next: Autopsy, FTK Imager, Wireshark, Volatility, Sleuth Kit" />
+</p>
+
+---
+
+## 🚀 Current Focus & Projects
+
+<p>
+  <img src="assets/focus.svg" alt="Current focus: EC-Council DFE in progress, Case 001 done, TryHackMe learning, CompTIA Security+ planned" />
+</p>
+
+### 📂 My practice cases
+
+| Case | What I did | Status |
+| :-- | :-- | :--: |
+| [**Case 001: Evidence integrity**](https://github.com/srishyamdigitalforensics/case-001-evidence-integrity) | Made a working copy, proved it matched the original with SHA-256, and showed that a one-letter change gives a totally different hash. | ✅ Done |
+| Case 002 | Coming soon | ⏳ Next |
+
+---
+
+## 📊 Progress
+
+<p align="center">
+  <img src="assets/progress.svg" alt="Progress: DFE modules 2 of 12, practice cases 1" width="700" />
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sri-shyam-242473239"><img src="assets/btn-linkedin.svg" alt="LinkedIn Profile" /></a>
+  &nbsp;
+  <a href="https://github.com/srishyamdigitalforensics/case-001-evidence-integrity"><img src="assets/btn-case.svg" alt="Case 001 Report" /></a>
+</p>
+
+<p align="center"><b>✨ Learn → Practice → Document → Repeat</b></p>
+<p align="center"><i>Evidence first. Proof always.</i></p>
