@@ -1,11 +1,11 @@
 <h1 align="center">Hi, I'm Sri Shyam 👋</h1>
 
 <p align="center">
-  <img src="assets/typing.svg" alt="Aspiring Digital Forensics and Incident Response Analyst. Learning evidence handling, one case at a time. Evidence first. Proof always." />
+  <img src="typing.svg" alt="Aspiring Digital Forensics and Incident Response Analyst. Learning evidence handling, one case at a time. Evidence first. Proof always." />
 </p>
 
 <p align="center">
-  <img src="assets/banner.svg" alt="Welcome to my DFIR Space" width="100%" />
+  <img src="banner.svg" alt="Welcome to my DFIR Space" width="100%" />
 </p>
 
 ---
@@ -24,7 +24,7 @@
 </ul>
 </td>
 <td align="center" width="340">
-  <img src="assets/about.svg" alt="Hard disk with a magnifier showing a fingerprint" width="320" />
+  <img src="about.svg" alt="Hard disk with a magnifier showing a fingerprint" width="320" />
 </td>
 </tr>
 </table>
@@ -36,13 +36,13 @@
 **Tools I use now**
 
 <p>
-  <img src="assets/stack-using.svg" alt="Tools I use now: macOS, Terminal, SHA-256, Git, GitHub, Markdown" />
+  <img src="stack-using.svg" alt="Tools I use now: macOS, Terminal, SHA-256, Git, GitHub, Markdown" />
 </p>
 
 **Tools I want to learn next**
 
 <p>
-  <img src="assets/stack-learning.svg" alt="Tools I am learning next: Autopsy, FTK Imager, Wireshark, Volatility, Sleuth Kit" />
+  <img src="stack-learning.svg" alt="Tools I am learning next: Autopsy, FTK Imager, Wireshark, Volatility, Sleuth Kit" />
 </p>
 
 ---
@@ -50,7 +50,7 @@
 ## 🚀 Current Focus & Projects
 
 <p>
-  <img src="assets/focus.svg" alt="Current focus: EC-Council DFE in progress, Case 001 done, TryHackMe learning, CompTIA Security+ planned" />
+  <img src="focus.svg" alt="Current focus: EC-Council DFE in progress, Case 001 done, TryHackMe learning, CompTIA Security+ planned" />
 </p>
 
 ### 📂 My practice cases
@@ -65,7 +65,7 @@
 ## 📊 Progress
 
 <p align="center">
-  <img src="assets/progress.svg" alt="Progress: DFE modules 2 of 12, practice cases 1" width="700" />
+  <img src="progress.svg" alt="Progress: DFE modules 2 of 12, practice cases 1" width="700" />
 </p>
 
 ---
@@ -73,10 +73,5 @@
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sri-shyam-242473239"><img src="assets/btn-linkedin.svg" alt="LinkedIn Profile" /></a>
+  <a href="https://www.linkedin.com/in/sri-shyam-242473239"><img src="btn-linkedin.svg" alt="LinkedIn Profile" /></a>
   &nbsp;
-  <a href="https://github.com/srishyamdigitalforensics/case-001-evidence-integrity"><img src="assets/btn-case.svg" alt="Case 001 Report" /></a>
-</p>
-
-<p align="center"><b>✨ Learn → Practice → Document → Repeat</b></p>
-<p align="center"><i>Evidence first. Proof always.</i></p>
