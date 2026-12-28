@@ -76,7 +76,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/sri-shyam-242473239"><img src="btn-linkedin.svg" alt="LinkedIn Profile" /></a>
   &nbsp;
-  <a href="https://github.com/srishyamdigitalforensics/case-001-evidence-integrity"><img src="btn-case.svg" alt="Case 001 Report" /></a>
+ 
 </p>
 
 <p align="center"><b>✨ Learn → Practice → Document → Repeat</b></p>
