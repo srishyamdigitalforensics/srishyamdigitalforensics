@@ -58,7 +58,8 @@
 | Case | What I did | Status |
 | :-- | :-- | :--: |
 | [**Case 001: Evidence integrity**](https://github.com/srishyamdigitalforensics/case-001-evidence-integrity) | Made a working copy, proved it matched the original with SHA-256, and showed that a one-letter change gives a totally different hash. | ✅ Done |
-| Case 002 | Coming soon | ⏳ Next |
+| [**Case 002: File signatures**](https://github.com/srishyamdigitalforensics/case-002-file-signatures) | Renamed copies of a picture and a PDF to hide what they are, then caught the lie with file signatures and showed with SHA-256 that the content did not change. | ✅ Done |
+| Case 003 | Coming soon | ⏳ Next |
 
 ---
 
